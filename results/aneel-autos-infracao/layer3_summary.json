@@ -1,6 +1,6 @@
 {
  "toolkit": "5ltep-layer3 v0.1.0",
- "generated_at": "2026-10-05T13:48:52+00:00",
+ "generated_at": "2026-11-05T14:08:10+00:00",
  "profile": {
   "id": "aneel-autos-infracao",
   "title": "ANEEL infraction notices (Autos de Infração), Brazil",
@@ -13,32 +13,34 @@
  "source": {
   "profile": "aneel-autos-infracao",
   "profile_sha256": "648a61406c676cbab743fb8cd6abcd3f744791acd0168eb774be6c118fa02225",
-  "as_of": "2026-10-05T13:46:56.835806",
+  "as_of": "2026-11-05T14:05:49.127175",
   "dataset_id": "auto-de-infracao",
   "dataset_url": "https://dadosabertos.aneel.gov.br/dataset/auto-de-infracao",
-  "dataset_metadata_modified": "2026-10-05T08:01:04.928489",
+  "dataset_metadata_modified": "2026-11-02T08:03:11.146119",
   "license": "Open Data Commons Open Database License (ODbL)",
   "resource_id": "f221158a-93a3-423f-b794-4312b6985a24",
   "resource_name": "auto-infracao.csv",
   "resource_url": "https://dadosabertos.aneel.gov.br/dataset/4d690c9d-8158-4b04-ae44-7d3de8616271/resource/f221158a-93a3-423f-b794-4312b6985a24/download/auto-infracao.csv",
-  "download_started_at": "2026-10-05T13:47:01+00:00",
-  "size_bytes": 709575,
-  "checksum_sha256": "a05192defd1399864639e899a5fbdc2ca6661e543a0aa1ff998edc7ce75b8d13",
+  "download_started_at": "2026-11-05T14:05:51+00:00",
+  "size_bytes": 713364,
+  "checksum_sha256": "f3ef9fe8b40f487877ee4181acbc57937671547ca82c445f7d86ef68892fd4d7",
   "aggregation": {
-   "rows_read": 1619,
-   "rows_after_filters": 1619,
+   "rows_read": 1629,
+   "rows_after_filters": 1629,
    "rows_invalid_date": 0,
    "rows_missing_key": 0,
    "rows_duplicate_key_dropped": 11,
    "rows_excluded": 0,
    "rows_future_date": 0,
+   "last_record_month": "2026-10",
    "rows_without_penalty_total_brl": 19,
    "first_month": "2018-06",
-   "last_complete_month": "2026-09"
+   "last_complete_month": "2026-10"
   },
+  "source_checks": [],
   "analysis_period": [
    "2018-06",
-   "2026-09"
+   "2026-10"
   ]
  },
  "series": {
@@ -47,9 +49,9 @@
  },
  "analysis_period": [
   "2018-06",
-  "2026-09"
+  "2026-10"
  ],
- "months": 100,
+ "months": 101,
  "method_parameters": {
   "baseline_window": 12,
   "zscore_k": 3.0,
@@ -82,8 +84,8 @@
   "l3_window_months": 12
  },
  "environment": {
-  "python": "3.11.16",
-  "platform": "Linux-6.17.0-1022-azure-x86_64-with-glibc2.39",
+  "python": "3.11.17",
+  "platform": "Linux-7.0.0-1017-azure-x86_64-with-glibc2.43",
   "packages": {
    "pandas": "3.0.6",
    "numpy": "2.4.6",
@@ -130,8 +132,8 @@
  },
  "layer3": {
   "window": [
-   "2025-10",
-   "2026-09"
+   "2025-11",
+   "2026-10"
   ],
   "pairs_evaluated": 24,
   "l3_rate": 0.9583,
